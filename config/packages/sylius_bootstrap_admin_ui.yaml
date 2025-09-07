@@ -1,0 +1,17 @@
+imports:
+    - { resource: '@SyliusBootstrapAdminUiBundle/config/app.php' }
+
+# config/packages/sylius_bootstrap_admin_ui.yaml
+# ...
+sylius_twig_hooks:
+    hooks:
+        # ...
+        # Disabling Symfony UX stylesheets
+        'sylius_admin.base#stylesheets':
+            symfony_ux:
+                enabled: false    
+           
+        # Disabling Stimulus App        
+        'sylius_admin.base#javascripts':
+            symfony_ux:
+                enabled: false
