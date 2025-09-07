@@ -15,3 +15,13 @@ sylius_twig_hooks:
         'sylius_admin.base#javascripts':
             symfony_ux:
                 enabled: false
+
+        'sylius_admin.book.show.content':
+            body:
+                template: 'book/show/content/body.html.twig'
+
+        'sylius_admin.book.show.content.header.title_block':
+            title:
+                template: '@SyliusBootstrapAdminUi/shared/crud/common/content/header/title_block/title.html.twig'
+                configuration:
+                    title: '@=_context.book.getTitle()'
